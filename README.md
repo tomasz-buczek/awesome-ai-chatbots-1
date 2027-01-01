@@ -12,6 +12,7 @@
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF.
 - [ChatSonic](https://writesonic.com/chat) - An AI-powered assistant that enables text and image creation.
 - [Phind](https://www.phind.com/) - Phind is an intelligent search engine and assistant for programmers. Phind is smart enough to proactively ask you questions to clarify its assumptions and to browse the web (or your codebase) when it needs additional context. With our new VS Code extension.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API.
 
   
 ## Chatbot design
